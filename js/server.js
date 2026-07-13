@@ -51,10 +51,10 @@ const verificationModel = require('./models/verification');
 
 // Available trained models
 const TRAINED_USERS = {
-    'vamshi': path.join(CONFIG.MODELS_DIR, 'vamshi.h5'),
-    'vijay': path.join(CONFIG.MODELS_DIR, 'vijay.h5'),
-    'yashwant': path.join(CONFIG.MODELS_DIR, 'yashwant.h5'),
-    'naveen': path.join(CONFIG.MODELS_DIR, 'naveen.h5')
+    'vinay shankar': path.join(CONFIG.MODELS_DIR, 'vamshi.h5'),
+    'nagasai': path.join(CONFIG.MODELS_DIR, 'vijay.h5'),
+    'shreesht': path.join(CONFIG.MODELS_DIR, 'yashwant.h5'),
+    'sumanth': path.join(CONFIG.MODELS_DIR, 'naveen.h5')
 };
 
 // ============================================
