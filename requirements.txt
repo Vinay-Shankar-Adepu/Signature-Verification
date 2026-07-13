@@ -1,0 +1,12 @@
+# Python Dependencies for Signature Verification
+# Install with: pip install -r requirements.txt
+
+# Image Processing
+opencv-python-headless==4.8.1.78
+numpy==1.26.4
+
+# Deep Learning Model Loading
+h5py>=3.9.0
+
+# Optional: For GPU support (uncomment if needed)
+# tensorflow>=2.13.0

@@ -1,0 +1,92 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+.npm
+.yarn
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# Development files
+.git/
+.gitignore
+.gitattributes
+.editorconfig
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Documentation (not needed in production)
+*.md
+!README.md
+templates/*.md
+templates/CRITICAL_FIX.md
+templates/PROFILE_*.md
+templates/MODELS_*.md
+templates/DESIGN_*.md
+SIGNATURE_*.md
+VALIDATION_*.md
+BALANCED_*.md
+CONFIDENCE_*.md
+CSS_*.md
+RELEASE_*.md
+
+# Test files
+test/
+tests/
+*.test.js
+*.spec.js
+coverage/
+
+# Build files
+dist/
+build/
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Environment files (will be set in Render)
+.env
+.env.local
+.env.production
+.env.development
+
+# Large assets not needed
+*.pdf
+*.zip
+*.tar.gz
+
+# IDE specific
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Project specific
+signatures_of_candidates/
