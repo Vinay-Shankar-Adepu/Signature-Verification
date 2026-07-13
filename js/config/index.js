@@ -63,11 +63,10 @@ const CONFIG = {
 
 // Available trained models (with aliases)
 const TRAINED_USERS = {
-    'vamshi': path.join(CONFIG.MODELS_DIR, 'vamshi.h5'),
-    'vijay': path.join(CONFIG.MODELS_DIR, 'vijay.h5'),
-    'yashwant': path.join(CONFIG.MODELS_DIR, 'yashwant.h5'),
-    'yash': path.join(CONFIG.MODELS_DIR, 'yashwant.h5'), // Alias
-    'naveen': path.join(CONFIG.MODELS_DIR, 'naveen.h5'),
+    'vinay shankar': path.join(CONFIG.MODELS_DIR, 'vamshi.h5'),
+    'nagasai': path.join(CONFIG.MODELS_DIR, 'vijay.h5'),
+    'shreesht': path.join(CONFIG.MODELS_DIR, 'yashwant.h5'),
+    'sumanth': path.join(CONFIG.MODELS_DIR, 'naveen.h5'),
     'anirudh': path.join(CONFIG.MODELS_DIR, 'anirudh.h5')
 };
 
