@@ -43,7 +43,7 @@ services:
       
       # Performance Optimization
       - key: NODE_OPTIONS
-        value: --max-old-space-size=512 # Optimize memory for free tier
+        value: --max-old-space-size=256 # Leave memory available for Python inference
     
     # Docker build configuration
     dockerfilePath: ./Dockerfile
@@ -52,8 +52,6 @@ services:
     # Scaling configuration (free tier)
     numInstances: 1
     
-    # Disk storage for uploads
-    disk:
-      name: signature-uploads
-      mountPath: /app/uploads
-      sizeGB: 1 # 1GB persistent storage
+    # Free instances use an ephemeral filesystem and cannot attach disks.
+    # Verification metadata remains in MongoDB Atlas, but uploaded images can
+    # be removed whenever the service restarts, redeploys, or spins down.
